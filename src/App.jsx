@@ -1,29 +1,22 @@
-import './App.css'
-import cheetahpic from "./assets/cheetah.jpg"
+import { HashRouter, Routes, Route } from 'react-router-dom'
+import Header from './components/Header'
+import Home from './pages/Home'
+import About from './pages/About'
+import Work from './pages/Work'
+import Resume from './pages/Resume'
 
 function App() {
-
-  const yourName = "Sara!!";
-
-  const currentYear = 2026;
-
   return (
-
-    <div>
-
-      <h1>Hello, React!</h1>
-
-      <h2>My name is {yourName}</h2>
-
-      <p>I’m learning React in {currentYear}.</p>
-
-      <p>This is my first React component!</p>
-    <img src={cheetahpic} alt="Cheetah" />  
-    </div>
-
-  );
-
+    <HashRouter>
+      <Header />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/work" element={<Work />} />
+        <Route path="/resume" element={<Resume />} />
+      </Routes>
+    </HashRouter>
+  )
 }
 
-
-export default App;
+export default App
