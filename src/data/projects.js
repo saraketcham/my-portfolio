@@ -1,5 +1,4 @@
 import client from "../assets/client.png"
-import mystery from "../assets/mystery.png"
 import todoable from "../assets/todoable.png"
 
 const projects = [
@@ -8,7 +7,7 @@ const projects = [
     title: "Mystery in outerspace",
     description: "You are a researcher going to Mars when diasaster strikes, can you restore power without succumbing to the pressure?",
     date: "Aug, 2026",
-    image: mystery,
+    image: "images/mystery.png",
     link: "https://saraketcham.github.io/StoryGame/Example/index.html"
   },
     {
